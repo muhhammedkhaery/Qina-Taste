@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qina Taste - Special Offers</title>
+    <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div id="navbar">
+            <img src="./img/logo.png" alt="Qina Taste Logo">
+            
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav role="navigation">
+                <ul id="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="offers.html" class="active">Offers</a></li>  
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="offers-page">
+            <div class="container">
+                <div class="title">
+                    <h2>Our Exclusive Offers</h2>
+                    <p>Don't miss out on these delicious deals!</p>
+                </div>
+                
+                <div class="offers-grid">
+                    <!-- العرض الأول -->
+                    <div class="offer-card">
+                        <img src="./img/offer1.png" alt="Quattro Pasta">
+                        <div class="offer-content">
+                            <h3>Quattro Pasta</h3>
+                            <p>A rich blend of four cheeses with premium pasta, baked to golden perfection.</p>
+                            <div class="price">
+                                <del>$55.00</del>
+                                <span class="new-price">$18.00</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-third">Order Now</a>
+                        </div>
+                    </div>
+
+                    <!-- العرض الثاني -->
+                    <div class="offer-card">
+                        <img src="./img/offer2.png" alt="Vegetarian Pasta">
+                        <div class="offer-content">
+                            <h3>Vegetarian Pasta</h3>
+                            <p>Fresh seasonal vegetables tossed with al dente pasta and herbal sauce.</p>
+                            <div class="price">
+                                <del>$55.00</del>
+                                <span class="new-price">$18.00</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-third">Order Now</a>
+                        </div>
+                    </div>
+
+                    <!-- العرض الثالث -->
+                    <div class="offer-card">
+                        <img src="./img/offer3.png" alt="Gluten-Free Pasta">
+                        <div class="offer-content">
+                            <h3>Gluten-Free Pasta</h3>
+                            <p>Healthy and delicious gluten-free pasta made with organic ingredients.</p>
+                            <div class="price">
+                                <del>$55.00</del>
+                                <span class="new-price">$18.00</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-third">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Copyright &copy; 2026 All rights reserved | Made by 
+            <b><a href="#" target="_blank">CODERS TEAM</a></b>
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script>
+        function toggleMenu() {
+            const navList = document.getElementById('nav-list');
+            if(navList) {
+                navList.style.display = (navList.style.display === 'flex') ? 'none' : 'flex';
+            }
+        }
+    </script>
+</body>
+</html>

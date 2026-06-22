@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qina Taste - About Us</title>
+    <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="navbar">
+            <img src="./img/logo.png" alt="Qina Taste Logo">
+
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav role="navigation">
+                <ul id="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>The Qina Taste History</h2>
+                    <p>More than 25+ years of experience</p>
+                </div>
+
+                <div class="about-wrapper">
+                    <div class="about-text">
+                        <p>منذ أكثر من 25 عامًا، نقدم في مطعم Qina Taste تجربة طعام استثنائية تجمع بين الأصالة والجودة
+                            العالية. نؤمن بأن الطعام ليس مجرد وجبة، بل هو لحظة سعادة تجمع العائلة والأصدقاء حول مائدة
+                            مليئة بالنكهات الذكيرة والخدمة الراقية.</p>
+
+                        <p>نختار مكوناتنا بعناية فائقة من أفضل المزارع والموردين المحليين في قنا، ونعدّها بأيدي طهاة
+                            محترفين يحبون ما يفعلونه. سواء كنت تبحث عن عشاء رومانسي، أو غداء عمل سريع، أو احتفال خاص مع
+                            أحبائك — فنحن هنا لنجعل كل لحظة لا تُنسى.</p>
+
+                        <a href="contact.html" class="btn btn-secondary">LEARN MORE</a>
+                    </div>
+
+                    <div class="about-image">
+                        <img src="./img/about_img.png" alt="Pizza">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Copyright &copy; 2026 All rights reserved | Made by
+            <b><a href="#" target="_blank">CODERS TEAM</a></b>
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script>
+        function toggleMenu() {
+            const navList = document.getElementById('nav-list');
+            if (navList) {
+                navList.style.display = (navList.style.display === 'flex') ? 'none' : 'flex';
+            }
+        }
+    </script>
+</body>
+
+</html>

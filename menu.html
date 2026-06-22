@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qina Taste - Menu</title>
+    <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head> 
+<body>
+
+    <header>
+        <div id="navbar">
+            <img src="./img/logo.png" alt="Qina Taste Logo">
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <nav role="navigation">
+                <ul id="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu">
+            <div class="container">
+                <div class="title">
+                    <h2>Our Special Menu</h2>
+                    <p>Order two and get third for free</p>
+                </div>
+
+                <!-- حاوية المنيو الرئيسية -->
+                <div class="menu-container">
+                    
+                    <!-- العمود الأيسر -->
+                    <div class="menu-col">
+                        <div class="menu-item">
+                            <img src="./img/food1.png" alt="LASAL Cheese">
+                            <div class="item-info">
+                                <h3>LASAL CHEESE <span>$18.00</span></h3>
+                                <p>Layers of fresh pasta baked with rich mozzarella and parmesan cheese.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food2.png" alt="JUMBO CRAB SHRIMP">
+                            <div class="item-info">
+                                <h3>JUMBO CRAB SHRIMP <span>$24.00</span></h3>
+                                <p>Succulent jumbo shrimp stuffed with crab meat and grilled to perfection.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food3.png" alt="KOKTAIL JUICE">
+                            <div class="item-info">
+                                <h3>KOKTAIL JUICE <span>$12.00</span></h3>
+                                <p>A refreshing mix of seasonal fruits blended with a hint of mint.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food4.png" alt="CAPO STEAK">
+                            <div class="item-info">
+                                <h3>CAPO STEAK <span>$60.00</span></h3>
+                                <p>Premium beef tenderloin served with garlic butter and roasted vegetables.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food5.png" alt="ORGANIC FRUIT SALAD">
+                            <div class="item-info">
+                                <h3>ORGANIC FRUIT SALAD <span>$8.00</span></h3>
+                                <p>Freshly cut organic fruits drizzled with honey and lemon dressing.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food6.png" alt="CHEESE PIZZA">
+                            <div class="item-info">
+                                <h3>CHEESE PIZZA <span>$18.00</span></h3>
+                                <p>Classic Italian pizza topped with mozzarella, cheddar, and parmesan cheese.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- العمود الأيمن -->
+                    <div class="menu-col">
+                        <div class="menu-item">
+                            <img src="./img/food7.jpeg" alt="KOFTA MEAT">
+                            <div class="item-info">
+                                <h3>KOFTA MEAT <span>$40.00</span></h3>
+                                <p>Traditional Egyptian spiced minced meat grilled over charcoal.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food8.jpeg" alt="SPANISH PIES">
+                            <div class="item-info">
+                                <h3>SPANISH PIES <span>$14.00</span></h3>
+                                <p>Crispy pastry filled with savory Spanish olives and melted cheese.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food9.jpeg" alt="CHEESE TOAST">
+                            <div class="item-info">
+                                <h3>CHEESE TOAST <span>$6.00</span></h3>
+                                <p>Toasted bread loaded with melted cheese and a sprinkle of oregano.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food10.jpeg" alt="FRUIT SALAD">
+                            <div class="item-info">
+                                <h3>FRUIT SALAD <span>$14.00</span></h3>
+                                <p>A colorful bowl of mixed fresh fruits with yogurt topping.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food11.jpeg" alt="CHICKEN SHAWARMA">
+                            <div class="item-info">
+                                <h3>CHICKEN SHAWARMA <span>$20.00</span></h3>
+                                <p>Marinated chicken slices wrapped in warm pita with garlic sauce and pickles.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food12.jpeg" alt="MEGA CHEESE PIZZA">
+                            <div class="item-info">
+                                <h3>MEGA CHEESE PIZZA <span>$30.00</span></h3>
+                                <p>Extra large pizza overloaded with four types of premium cheese.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <button class="btn btn-third"><a href="#">EXPLORE FULL MENU</a></button>   
+                </div>
+            </div>
+        </section>
+
+        <section id="daytime">
+            <div class="container">
+                <div class="daytime-items">
+                    <div class="daytime-item">
+                        <img src="./img/breckfastIcon.png" alt="Breakfast">
+                        <h3>Breakfast</h3>
+                        <p>8:00 am to 10:00 am</p>
+                    </div>
+                    <div class="daytime-item">
+                        <img src="./img/lunchIcon.png" alt="Lunch">
+                        <h3>Lunch</h3>
+                        <p>4:00 pm to 7:00 pm</p>
+                    </div>
+                    <div class="daytime-item">
+                        <img src="./img/dinnerIcon.png" alt="Dinner">
+                        <h3>Dinner</h3>
+                        <p>9:00 pm to 1:00 Am</p>
+                    </div>
+                    <div class="daytime-item">
+                        <img src="./img/dessertIcon.png" alt="dessert">
+                        <h3>Dessert</h3>
+                        <p>All day</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Copyright &copy; 2026 All rights reserved | Made by 
+            <b><a href="#" target="_blank">CODERS TEAM</a></b>
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script>
+        function toggleMenu() {
+            const navList = document.getElementById('nav-list');
+            if(navList) {
+                navList.style.display = (navList.style.display === 'flex') ? 'none' : 'flex';
+            }
+        }
+    </script> 
+</body>
+</html>
